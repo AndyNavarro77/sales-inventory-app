@@ -1,0 +1,19 @@
+# .NET
+SalesInventory/bin/
+SalesInventory/obj/
+SalesInventory/appsettings.Development.json
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Python
+analytics/venv/
+analytics/__pycache__/
+analytics/routers/__pycache__/
+analytics/services/__pycache__/
+analytics/.env
+
+# General
+.DS_Store
+*.user
